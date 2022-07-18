@@ -1,10 +1,19 @@
-Welcome to the ETI-C-25_VSK2 wiki!
+# Welcome to the ETI-C-25_VSK2 wiki!
 
-Test Wiki for ETI-C-25
+## Test Wiki for ETI-C-25
 
-Remove error nr. 255
+### Remove error nr. 255
 1.Insert a tool
 2.Remove a tool
 3. Add a picture
-![Brez naslova](https://user-images.githubusercontent.com/407292/179458996-3871a8e3-84b4-42c6-8a2a-88c694a03b2b.png)
+![03553-101-00](https://user-images.githubusercontent.com/407292/179459509-2edb6c7c-6e24-4580-b4ea-aec816406c09.PNG)
+
+***
+
+### ### Remove error nr. 255
+> 1.Insert a tool
+> 2.Remove a tool
+![03553-101-00](https://user-images.githubusercontent.com/407292/179459509-2edb6c7c-6e24-4580-b4ea-aec816406c09.PNG)
+
+***
 
